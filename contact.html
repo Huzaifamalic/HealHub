@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | HealHub</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- AOS CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- EmailJS -->
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script>
+    (function(){
+      emailjs.init("oIFXLHEzVbkKZ1OMx"); // 🔹 Your EmailJS Public Key
+    })();
+  </script>
+
+  <!-- SweetAlert2 -->
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-light shadow-sm fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-danger" href="index.html">HealHub</a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Contact Section -->
+  <section class="py-5 mt-5">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h2 class="fw-bold text-danger">Get In Touch</h2>
+        <p class="text-muted">We’d love to hear from you. Send us a message!</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Contact Form -->
+        <div class="col-lg-6 col-md-8 mx-auto" data-aos="fade-up">
+          <form id="contact-form" class="p-4 bg-light rounded shadow">
+            <div class="mb-3">
+              <label class="form-label">Name</label>
+              <input type="text" name="from_name" class="form-control" placeholder="Your Name" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input type="email" name="reply_to" class="form-control" placeholder="Your Email" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Phone</label>
+              <input type="tel" name="phone" class="form-control" placeholder="Your Phone Number" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Message</label>
+              <textarea name="message" class="form-control" rows="4" placeholder="Your Message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-danger w-100">Send Message</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="row justify-content-center mt-5">
+        <div class="col-lg-6 text-center" data-aos="fade-up">
+          <h5 class="fw-bold text-danger mb-3">Contact Information</h5>
+          <p><strong>Address:</strong> XX2R+FM, Orangi Town, Karachi, Pakistan</p>
+          <p><strong>Email:</strong> info@healhub.com</p>
+          <p><strong>Phone:</strong> +92 300 1234567</p>
+          <iframe class="w-100 rounded shadow mt-3" height="250" 
+                  src="https://www.google.com/maps/embed?pb=!1m18..." 
+                  style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="bg-light mt-5 pt-4" style="background-color: rgb(248, 249, 250);">
+  <div class="container">
+    <div class="row">
+      <!-- Company Info -->
+      <div class="col-md-4 mb-3">
+        <h5 style="color: #dc3545; margin-bottom: 1rem;">
+          <i class="fa-solid fa-heart-pulse me-2"></i>HealHub
+        </h5>
+        <p class="small text-dark">Your trusted platform for easy doctor appointments. Book, view, and manage with ease.</p>
+      </div>
+      
+      <!-- Quick Links -->
+      <div class="col-md-4 mb-3">
+  <h6 style="color: #dc3545; margin-bottom: 1rem;">Quick Links</h6>
+  <ul class="list-unstyled small">
+    <li><a href="index.html" class="text-dark text-decoration-none"><i class="fa-solid fa-home me-2"></i>Home</a></li>
+    <li><a href="about.html" class="text-dark text-decoration-none"><i class="fa-solid fa-info-circle me-2"></i>About Us</a></li>
+    <li><a href="contact.html" class="text-dark text-decoration-none"><i class="fa-solid fa-envelope me-2"></i>Contact</a></li>
+  </ul>
+</div>
+      
+      <!-- Social & Contact -->
+      <div class="col-md-4 mb-3">
+        <h6 style="color: #dc3545; margin-bottom: 1rem;">Connect With Us</h6>
+        <div class="d-flex gap-2 mb-3">
+          <a href="#" class="text-dark"><i class="fab fa-facebook fa-lg"></i></a>
+          <a href="#" class="text-dark"><i class="fab fa-twitter fa-lg"></i></a>
+          <a href="#" class="text-dark"><i class="fab fa-instagram fa-lg"></i></a>
+          <a href="#" class="text-dark"><i class="fab fa-whatsapp fa-lg"></i></a>
+        </div>
+        <p class="small text-dark">Email: support@healhub.com</p>
+      </div>
+    </div>
+    
+    <!-- Copyright -->
+    <hr class="my-3" style="border-color: rgba(0,0,0,0.1);">
+    <div class="text-center small">
+      <p class="text-dark">&copy; <span id="currentYear"></span> HealHub. All rights reserved. | Made with ❤️</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Footer JS (Dynamic Year) -->
+<script>
+  document.getElementById("currentYear").textContent = new Date().getFullYear();
+</script>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 1000, once: true });
+  </script>
+
+  <!-- EmailJS Send -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      const form = document.getElementById("contact-form");
+
+      form.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        emailjs.sendForm("service_oly5ywq", "template_x4bk5as", form)
+          .then(() => {
+            Swal.fire({
+              icon: "success",
+              title: "Message Sent!",
+              text: "Thank you for contacting us. We will get back to you soon.",
+              confirmButtonColor: "#3085d6"
+            });
+            form.reset();
+          }, (error) => {
+            Swal.fire({
+              icon: "error",
+              title: "Oops!",
+              text: "Something went wrong. Please try again.",
+              confirmButtonColor: "#d33"
+            });
+            console.error("EmailJS Error:", error);
+          });
+      });
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Appointment Dashboard</title>
+
+  <!-- Supabase & SweetAlert -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+  />
+</head>
+
+<body class="bg-light d-flex justify-content-center align-items-center min-vh-100">
+  <div class="card shadow-lg border-0" style="max-width: 450px; width: 100%;">
+    <div class="card-body">
+      <h3 class="text-center text-primary mb-4">
+        <i class="fa-solid fa-stethoscope me-2"></i>Book Appointment
+      </h3>
+
+      <!-- Dil Doctors -->
+      <div class="mb-3">
+        <label class="form-label fw-semibold">
+          <i class="fa-solid fa-heart-pulse text-danger me-2"></i>Cardiologist 
+        </label>
+        <select id="dilDoctorSelect" class="form-select mb-2">
+          <option value="">Select  doctor </option>
+        </select>
+        <select id="dilDaySelect" class="form-select mb-2" disabled>
+          <option value="">Select Day</option>
+        </select>
+        <select id="dilTimeSelect" class="form-select" disabled>
+          <option value="">Select Time</option>
+        </select>
+      </div>
+
+      <!-- Ankh Doctors -->
+      <div class="mb-3">
+        <label class="form-label fw-semibold">
+          <i class="fa-regular fa-eye text-primary me-2"></i>Eye Specialist
+        </label>
+        <select id="ankhDoctorSelect" class="form-select mb-2">
+          <option value="">Select  Doctor</option>
+        </select>
+        <select id="ankhDaySelect" class="form-select mb-2" disabled>
+          <option value="">Select Day</option>
+        </select>
+        <select id="ankhTimeSelect" class="form-select" disabled>
+          <option value="">Select Time</option>
+        </select>
+      </div>
+
+      <!-- Haddi Doctors -->
+      <div class="mb-4">
+        <label class="form-label fw-semibold">
+          <i class="fa-solid fa-bone text-secondary me-2"></i>Orthopedic 
+        </label>
+        <select id="haddiDoctorSelect" class="form-select mb-2">
+          <option value="">Select  Doctor</option>
+        </select>
+        <select id="haddiDaySelect" class="form-select mb-2" disabled>
+          <option value="">Select Day</option>
+        </select>
+        <select id="haddiTimeSelect" class="form-select" disabled>
+          <option value="">Select Time</option>
+        </select>
+      </div>
+
+      <!-- Buttons -->
+      <div class="d-grid gap-2">
+  <!-- Book Appointment Button -->
+  <button id="btnBook" class="btn btn-primary">
+    <i class="fa-solid fa-calendar-check me-2"></i>Book Appointment
+  </button>
+  
+  <!-- My Bookings Link (New <a> Tag) -->
+  <a href="mybookings.html" class="btn btn-info text-white text-decoration-none">
+    <i class="fa-solid fa-list me-2"></i>My Bookings
+  </a>
+  
+  <!-- Logout Button -->
+  <button id="btnLogout" class="btn btn-danger">
+    <i class="fa-solid fa-right-from-bracket me-2"></i>Logout
+  </button>
+</div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Your Script -->
+  <script src="dashboard.js"></script>
+</body>
+</html>
